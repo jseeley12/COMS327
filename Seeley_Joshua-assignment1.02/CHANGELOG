@@ -1,0 +1,6 @@
+2/5/2024 - Began working and updated main function for creation of all maps. This includes memory allocation and freeing memory. Also worked on
+movetomap function.
+2/6/2024 - Began working on player inputs and implemented current location based on what map you moved to. After implemented fixed many bugs with
+the fly user input.
+2/7/2024 - Updated Pathhorizontal and PathVertical to include checks on where to put gates and not to be place gates
+on the edge of the maps. Worked on finsishing connecting gates.

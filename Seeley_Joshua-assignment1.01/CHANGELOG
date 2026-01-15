@@ -1,0 +1,4 @@
+1/27/2024 - Created the methods/functions for the outline of the project, implemented the border, printterrain function, and some of main.
+1/28/2024 - Created the randomization, space creation and placement of tall grass, water, trees, rocks, and plains. Also implemented the roads and main.
+1/29/2024 - Fixed a bug where the program would stackdump and segmentation fault every few executions. Also worked on getting the roads to become more curvy.
+1/30/2024 - finished tweaking the program and randomization. Added pokemart and pokecenter functions. 
